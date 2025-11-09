@@ -1,0 +1,12 @@
+{
+  "name": "ejercicio3_node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ejercicio3.js",
+  "scripts": {
+    "start": "node ejercicio3.js"
+  },
+  "keywords": [],
+  "author": "Javier Rozalén",
+  "license": "ISC"
+}
